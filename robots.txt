@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://artinalipour13-lgtm.github.io/asoufarad-digital-catalog/sitemap.xml
